@@ -233,6 +233,10 @@
 
   - Featured tools: [域名 Whois 详细信息查询](https://www.toolnb.com/domaininfo/baidu.com.html), [Alexa 历史排名查询](https://www.toolnb.com/alexa/baidu.com.html), [域名被墙查询](https://www.toolnb.com/beiqiang/index.html)
 
+- [tools.alinkgram.com](https://tools.alinkgram.com/zh/) - ALink Tools - 免费的图片、PDF、文档、音视频与文本浏览器工具
+
+  - Featured tools: [图片背景移除](https://tools.alinkgram.com/remove-background/), [图片压缩](https://tools.alinkgram.com/image-compressor/), [CSV 转 Excel](https://tools.alinkgram.com/csv-to-excel/), [PDF 转 HTML](https://tools.alinkgram.com/pdf-to-html/), [烧录视频字幕](https://tools.alinkgram.com/add-subtitles-to-video/)
+
 - [tools.fun](https://tools.fun/) - 在线工具箱
 
   - Featured tools: [正则表达式测试](https://tools.fun/regexp.html), [Websocket 测试](http://tools.fun/websocket.html), [时间戳转换](https://tools.fun/timestamp.html)
