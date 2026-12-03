@@ -316,6 +316,8 @@ https://www.lddgo.net/
 
 ## 🧰 其他工具箱
 
+- [ActNow](https://actnow.dev/zh) - 面向 macOS 的本地优先独立应用集合，包含免费开源的本地语音工作室 [AudioSmith](https://actnow.dev/zh/audiosmith)、本地语音输入 [VoxtMini](https://actnow.dev/zh/voxtmini) / [Auralink](https://actnow.dev/zh/auralink)，以及屏幕取色器 [Pik](https://actnow.dev/zh/pik)、本地会议转写 [Dicta](https://actnow.dev/zh/dicta) 与邮件客户端 [Inboxly](https://actnow.dev/zh/inboxly)。
+
 ...
 
 ## 🏷️ 小鱼标签 (UTags) - 为链接添加用户标签
