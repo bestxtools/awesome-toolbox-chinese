@@ -28,6 +28,8 @@
 
   - Featured tools: [最大公约数](https://www.3xm.cn/app/max_divisor), [瑞文(IQ)智商测试](https://www.3xm.cn/app/ruiwen), [油耗计算器](https://www.3xm.cn/app/youhao)
 
+- [500toolbox.com](https://www.500toolbox.com/) - 500Toolbox - 500+ free online tools for PDFs, images, video, converters and calculators. No sign-up (🇬🇧)
+  - Featured tools: [PDF Tools](https://www.500toolbox.com/tools/pdf), [AI Background Removal](https://www.500toolbox.com/tools/image/remove-background), [Image Tools](https://www.500toolbox.com/tools/image), [Calculators](https://www.500toolbox.com/tools/calculator), [Developer Tools](https://www.500toolbox.com/tools/developer)
 - [67tool.com](https://www.67tool.com/) - 即时工具-致力打造即用即走型在线工具箱
 
   - Featured tools: [视频剪切](https://www.67tool.com/video/edit?type=cut), [图片压缩](https://www.67tool.com/images/imgCompress), [图片放大](https://www.67tool.com/images/enlarge)
