@@ -133,6 +133,10 @@
 
   - Featured tools: [网络测速](https://ol.woobx.cn/tool/speedtest), [番茄时钟](https://ol.woobx.cn/tool/pomodoro-clock), [图片转 Base64](https://ol.woobx.cn/tool/image2base64)
 
+- [pdfsmartkit.org](https://pdfsmartkit.org/) - PDF Smart Kit - 36 free PDF tools in the browser: merge, split, compress, convert, edit (🇬🇧)
+
+  - Featured tools: [Merge PDF](https://pdfsmartkit.org/merge-pdf), [Split PDF](https://pdfsmartkit.org/split-pdf), [Compress PDF](https://pdfsmartkit.org/compress-pdf), [PDF to Word](https://pdfsmartkit.org/pdf-to-word), [Edit PDF](https://pdfsmartkit.org/edit)
+
 - [piliapp.com](https://cn.piliapp.com/) - 工具邦 - PiliApp
 
   - Featured tools: [随机抽签器](https://cn.piliapp.com/random/lots/), [抛硬币](https://cn.piliapp.com/random/coin/), [轮盘](https://cn.piliapp.com/random/wheel/)
