@@ -133,6 +133,10 @@
 
   - Featured tools: [网络测速](https://ol.woobx.cn/tool/speedtest), [番茄时钟](https://ol.woobx.cn/tool/pomodoro-clock), [图片转 Base64](https://ol.woobx.cn/tool/image2base64)
 
+- [panetool.com](https://panetool.com/) - PaneTool - Free Local-First Online Tools (🇬🇧)
+
+  - Featured tools: [Image Compressor](https://panetool.com/tools/image-compressor), [Video Compressor](https://panetool.com/tools/video-compressor), [JSON Formatter](https://panetool.com/tools/json-formatter)
+
 - [piliapp.com](https://cn.piliapp.com/) - 工具邦 - PiliApp
 
   - Featured tools: [随机抽签器](https://cn.piliapp.com/random/lots/), [抛硬币](https://cn.piliapp.com/random/coin/), [轮盘](https://cn.piliapp.com/random/wheel/)
