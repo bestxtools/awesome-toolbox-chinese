@@ -137,6 +137,10 @@
 
   - Featured tools: [随机抽签器](https://cn.piliapp.com/random/lots/), [抛硬币](https://cn.piliapp.com/random/coin/), [轮盘](https://cn.piliapp.com/random/wheel/)
 
+- [qdcto.com](https://qdcto.com/) - 轻点工具箱，免费中文办公与开发者工具，本地处理不上传
+
+  - Featured tools: [SKILL.md 生成器](https://qdcto.com/pages/skill_md_generator.html), [HTML 在线预览](https://qdcto.com/pages/html_preview.html), [个税计算器](https://qdcto.com/pages/chinese_tools/tax.html)
+
 - [qtool.net](https://www.qtool.net/) - 在线工具-QTOOl 工具大家常用的工具箱
 
   - Featured tools: [在线抠图，在线删除图片背景](https://www.qtool.net/imgmatting), [图片压缩](https://www.qtool.net/tpys), [在线拼图](https://www.qtool.net/picstitching)
