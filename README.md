@@ -277,6 +277,10 @@
 
   - Featured tools: [随机密码生成](https://utils.fun/generate/rand-password.html), [二维码生成](https://utils.fun/generate/qrcode.html), [图片离线加水印](https://utils.fun/generate/watermark.html)
 
+- [vidtidy.cn](https://vidtidy.cn/) - 净影VidTidy - AI 视频处理工具箱：去字幕、去水印、高清修复、文案提取
+
+  - Featured tools: [去字幕](https://vidtidy.cn/), [去水印](https://vidtidy.cn/), [文案提取](https://vidtidy.cn/)
+
 - [wanderplan.net](https://www.wanderplan.net/) - 漫步工具 \| 在线工具箱
 
   - Featured tools: [字数统计](https://www.wanderplan.net/tools/word-count), [简繁体转换](https://www.wanderplan.net/tools/jian-fan), [模板内容生成](https://www.wanderplan.net/tools/template)
