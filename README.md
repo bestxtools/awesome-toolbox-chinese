@@ -297,6 +297,10 @@
 
   - Featured tools: [音乐搜索器](https://www.yeyulingfeng.com/tools/music/), [长度单位换算](https://www.yeyulingfeng.com/tools/unit.html), [中国亲戚关系计算器](https://www.yeyulingfeng.com/tools/qinqi.html)
 
+- [zangxixitech.cn](https://zangxixitech.cn/) - 号码通查 - 手机号号码标记免费查询与清除指引
+
+  - Featured tools: [号码标记查询](https://zangxixitech.cn/), [号码标记清除指引](https://zangxixitech.cn/)
+
 - [zxgj.cn](https://www.zxgj.cn/) - 在线工具网 - 工作生活好帮手
 
   - Featured tools: [九宫格切图](https://www.zxgj.cn/g/jiugongge), [快递单号查询](https://www.zxgj.cn/g/kuaidi), [利息计算器](https://www.zxgj.cn/g/lixi)
