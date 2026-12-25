@@ -125,6 +125,10 @@
 
   - Featured tools: [What is my IP](https://manytools.org/network/what-is-my-ip/), [Type upside down](https://manytools.org/facebook-twitter/type-upside-down-aboqe/), [ASCII banners](https://manytools.org/hacker-tools/ascii-banner/)
 
+- [nosubapp.com](https://nosubapp.com/) - NoSub - Free browser player for Twitch & Kick VODs and clips with synced replay chat, no signup or extension required (🇬🇧)
+
+  - Featured tools: [Twitch VOD Player](https://nosubapp.com/twitch), [Kick VOD Player](https://nosubapp.com/kick), [VOD Availability Checker](https://nosubapp.com/vod-checker), [HLS M3U8 Inspector](https://nosubapp.com/m3u8-inspector)
+
 - [oktools.net](https://oktools.net/) - 在线工具 - OKTools
 
   - Featured tools: [JSON 格式化](https://oktools.net/json), [Unix 时间戳](https://oktools.net/timestamp), [图片 Base64 编码](https://oktools.net/image2base64)
