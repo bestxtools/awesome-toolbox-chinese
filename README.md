@@ -314,6 +314,8 @@ https://tool.browser.qq.com/
 https://www.lddgo.net/
 -->
 
+- [WareRushAI](https://warerushai.com/zh) - AI 驱动的全渠道库存同步、智能仓储管理、多平台订单履约与自动化开票平台
+
 ## 🧰 其他工具箱
 
 ...
